@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+
+# Local credentials and tooling
+.env
+.env.*
+!.env.example
+.vercel/
+node_modules/
+*.log
+
+# Generated deployment bundles and personal notebook exports
+*.zip
+index-backup.html
+bitbyte-backup*.json
